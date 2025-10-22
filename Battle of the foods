@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Battle 2D – Prototype</title>
+  <style>
+    canvas { background: #111; display: block; margin: 0 auto; border:2px solid #fff; }
+    body { text-align: center; color: #fff; font-family: Arial; }
+  </style>
+</head>
+<body>
+<h1>Food Battle 2D Prototype</h1>
+<p>WASD to move, mouse to aim/shoot, keys 1-3 for abilities</p>
+<canvas id="gameCanvas" width="900" height="600"></canvas>
+<script>
+const canvas = document.getElementById('gameCanvas');
+const ctx = canvas.getContext('2d');
+
+let keys = {};
+document.addEventListener('keydown', e=>keys[e.key]=true);
+document.addEventListener('keyup', e=>keys[e.key]=false);
+
+let
